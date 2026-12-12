@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Province A data feed: Ontario vehicle registry export
+  Source: vehicle_registry_db (Vehicles + Owners + TheftReports)
+  One <Vehicle> element per vehicle registered in Ontario, with its current owner.
+-->
+<ProvincialRegistry province="Ontario" regionCode="ON" exportDate="2025-11-20" recordCount="5">
+
+  <Vehicle vin="2T3DFREV5PW102345" status="Active">
+    <Make>Toyota</Make>
+    <Model>RAV4</Model>
+    <Year>2023</Year>
+    <Color>Silver</Color>
+    <Registration>
+      <PlateNumber>CKTR 482</PlateNumber>
+      <RegistrationDate>2023-03-15</RegistrationDate>
+    </Registration>
+    <Owner ownerId="1">
+      <FullName>Liam Patel</FullName>
+      <Address>45 King St W, Toronto, ON M5H 1J8</Address>
+      <PhoneNumber>416-555-0142</PhoneNumber>
+    </Owner>
+  </Vehicle>
+
+  <Vehicle vin="5TDKDRAH4PS012876" status="Stolen">
+    <Make>Toyota</Make>
+    <Model>Highlander</Model>
+    <Year>2023</Year>
+    <Color>Black</Color>
+    <Registration>
+      <PlateNumber>DJWM 917</PlateNumber>
+      <RegistrationDate>2023-05-02</RegistrationDate>
+    </Registration>
+    <Owner ownerId="2">
+      <FullName>Sarah Chen</FullName>
+      <Address>210 Bank St, Ottawa, ON K2P 1X4</Address>
+      <PhoneNumber>613-555-0187</PhoneNumber>
+    </Owner>
+    <TheftReport reportId="1" status="Open">
+      <DateReported>2025-09-14</DateReported>
+      <ReportingAgency>Ottawa Police Service</ReportingAgency>
+    </TheftReport>
+  </Vehicle>
+
+  <Vehicle vin="2HKRS4H75PH405112" status="Stolen">
+    <Make>Honda</Make>
+    <Model>CR-V</Model>
+    <Year>2023</Year>
+    <Color>White</Color>
+    <Registration>
+      <PlateNumber>CLPA 305</PlateNumber>
+      <RegistrationDate>2023-07-21</RegistrationDate>
+    </Registration>
+    <Owner ownerId="3">
+      <FullName>Marcus Thompson</FullName>
+      <Address>88 Princess St, Kingston, ON K7L 1A6</Address>
+      <PhoneNumber>613-555-0119</PhoneNumber>
+    </Owner>
+    <TheftReport reportId="2" status="Open">
+      <DateReported>2025-10-02</DateReported>
+      <ReportingAgency>Kingston Police</ReportingAgency>
+    </TheftReport>
+  </Vehicle>
+
+  <Vehicle vin="1FTFW1E86NFA63021" status="Active">
+    <Make>Ford</Make>
+    <Model>F-150</Model>
+    <Year>2022</Year>
+    <Color>Blue</Color>
+    <Registration>
+      <PlateNumber>BXRT 664</PlateNumber>
+      <RegistrationDate>2022-04-09</RegistrationDate>
+    </Registration>
+    <Owner ownerId="1">
+      <FullName>Liam Patel</FullName>
+      <Address>45 King St W, Toronto, ON M5H 1J8</Address>
+      <PhoneNumber>416-555-0142</PhoneNumber>
+    </Owner>
+  </Vehicle>
+
+  <Vehicle vin="2T2BZMCA7NC328804" status="Active">
+    <Make>Lexus</Make>
+    <Model>RX 350</Model>
+    <Year>2022</Year>
+    <Color>Grey</Color>
+    <Registration>
+      <PlateNumber>DKSE 740</PlateNumber>
+      <RegistrationDate>2024-09-03</RegistrationDate>
+    </Registration>
+    <Owner ownerId="3">
+      <FullName>Marcus Thompson</FullName>
+      <Address>88 Princess St, Kingston, ON K7L 1A6</Address>
+      <PhoneNumber>613-555-0119</PhoneNumber>
+    </Owner>
+    <TheftReport reportId="3" status="Recovered">
+      <DateReported>2025-06-20</DateReported>
+      <ReportingAgency>Ontario Provincial Police</ReportingAgency>
+      <RecoveryDate>2025-07-03</RecoveryDate>
+    </TheftReport>
+  </Vehicle>
+
+</ProvincialRegistry>
